@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111d">
+  <title>Il mio albero di Natale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">✨ EDIZIONE NATALIZIA</div>
+      <h1>Il mio albero di Natale</h1>
+      <p>Un piccolo angolo di magia, tutto da personalizzare.</p>
+    </header>
+
+    <section class="stage" aria-label="Albero di Natale tridimensionale">
+      <div id="loading">Sto preparando le luci…</div>
+      <div id="scene"></div>
+      <div class="hint">Trascina per ruotare · Scroll per zoom</div>
+    </section>
+
+    <section class="panel">
+      <div class="control">
+        <label for="speed">Velocità di rotazione <output id="speedValue">0.7×</output></label>
+        <input id="speed" type="range" min="0" max="3" step="0.1" value="0.7">
+      </div>
+      <div class="control">
+        <label for="brightness">Luminosità luci <output id="brightnessValue">75%</output></label>
+        <input id="brightness" type="range" min="0" max="150" value="75">
+      </div>
+      <div class="control">
+        <label for="ambience">Luce dell'ambiente <output id="ambienceValue">45%</output></label>
+        <input id="ambience" type="range" min="0" max="100" value="45">
+      </div>
+      <div class="control">
+        <label for="ornamentColor">Colore delle palline</label>
+        <select id="ornamentColor">
+          <option value="classic">Classico (rosso, oro, blu)</option>
+          <option value="gold">Oro e champagne</option>
+          <option value="ice">Inverno (argento e azzurro)</option>
+          <option value="rainbow">Arcobaleno</option>
+        </select>
+      </div>
+      <div class="actions">
+        <button id="pauseSpin" type="button">⏸ Ferma rotazione</button>
+        <button id="toggleLights" type="button">💡 Spegni luci</button>
+      </div>
+      <div class="music">
+        <div>
+          <strong>🎵 La tua musica</strong>
+          <p>Seleziona un file audio dal tuo dispositivo (MP3, WAV, OGG…).</p>
+        </div>
+        <input id="audioFile" type="file" accept="audio/*">
+        <audio id="audio" controls></audio>
+      </div>
+      <p class="footnote">La musica viene riprodotta solo dopo un tuo comando. Il file audio resta sul tuo dispositivo e non viene caricato su GitHub.</p>
+    </section>
+    <footer>Buone feste! 🎄</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
